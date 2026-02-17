@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="serif-font"> <div class="container">
+        <header>
+            <img src="https://img.icons8.com/ios/50/9b59b6/book.png" class="logo" alt="logo">
+            <div class="settings">
+                <select id="font-family">
+                    <option value="serif">Serif</option>
+                    <option value="sans-serif">Sans Serif</option>
+                </select>
+                <div class="theme-toggle">
+                    <label class="switch">
+                        <input type="checkbox" id="dark-mode">
+                        <span class="slider round"></span>
+                    </label>
+                    <img src="https://img.icons8.com/ios/50/757575/moon-symbol.png" width="20" alt="moon">
+                </div>
+            </div>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search for any word...">
+            <button id="search-btn">
+                <img src="https://img.icons8.com/ios/50/a445ed/search--v1.png" width="20" alt="search">
+            </button>
+        </div>
+
+        <main id="result">
+            </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
